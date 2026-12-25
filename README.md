@@ -1,6 +1,6 @@
 # Blood Bank Management System (SQL Server)
 
-[Thumbnail](Thumbnail.png)
+![Thumbnail](Thumbnail.png)
 
 A relational database for a blood bank, written in T-SQL. It tracks donors, their donations, hospitals and the blood requests hospitals send, and it enforces a real-world rule: a donor must wait **56 days** between donations.
 
